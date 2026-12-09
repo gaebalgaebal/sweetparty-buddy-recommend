@@ -57,6 +57,10 @@ with sync_playwright() as p:
     pg.wait_for_timeout(600)
     press(app.get_by_role("button", name="짝꿍에게 추천받기").first)
     app.get_by_text("이렇게 읽었어").wait_for(timeout=90000)
+    try:   # 추천 근거(제외 방 칩)는 카드보다 늦게 그려질 수 있다
+        app.get_by_text("제외 장식 없음").first.wait_for(state="attached", timeout=15000)
+    except Exception:
+        pass
     pg.wait_for_timeout(1200)
     body = app.locator("[data-testid=stMainBlockContainer]").inner_text()
     checks = {
