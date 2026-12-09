@@ -1,0 +1,26 @@
+{
+  "rooms": [
+    {"id": "01", "name": "햇살 꽃방", "mood_tags": ["밝음"], "decor_tags": ["꽃", "나무"], "can_water": true},
+    {"id": "02", "name": "봄빛 찻방", "mood_tags": ["밝음"], "decor_tags": ["꽃", "찻잔"], "can_water": true},
+    {"id": "03", "name": "달빛 책방", "mood_tags": ["어두움", "조용함"], "decor_tags": ["책"], "can_water": true},
+    {"id": "04", "name": "고요한 찻방", "mood_tags": ["조용함"], "decor_tags": ["찻잔"], "can_water": true},
+    {"id": "05", "name": "유리 온실", "mood_tags": ["밝음"], "decor_tags": ["꽃", "나무"], "can_water": false},
+    {"id": "06", "name": "꽃이 핀 서재", "mood_tags": ["조용함"], "decor_tags": ["책", "꽃"], "can_water": true}
+  ],
+  "cases": [
+    {
+      "id": "A",
+      "input": "밝고 꽃이 많은 방에 가고 싶어. 나무 소품도 있으면 좋겠고, 지금 물 줄 수 있는 곳만 보여줘.",
+      "expected_intent": {"preferred_mood_tags": ["밝음"], "preferred_decor_tags": ["꽃", "나무"], "exclude_tags": [], "require_can_water": true},
+      "expected_top": [{"id": "01", "score": 4}, {"id": "02", "score": 3}],
+      "expected_exclusion_example": {"id": "05", "reason": "물주기 불가"}
+    },
+    {
+      "id": "B",
+      "input": "조용한 책방 느낌이면 좋겠어. 꽃 장식은 빼고, 지금 물 줄 수 있는 곳만 보여줘.",
+      "expected_intent": {"preferred_mood_tags": ["조용함"], "preferred_decor_tags": ["책"], "exclude_tags": ["꽃"], "require_can_water": true},
+      "expected_top": [{"id": "03", "score": 3}, {"id": "04", "score": 2}],
+      "expected_exclusion_example": {"id": "06", "reason": "제외 조건: 꽃"}
+    }
+  ]
+}

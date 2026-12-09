@@ -1,0 +1,40 @@
+{
+  "rooms": {
+    "01": {
+      "theme_id": "THEME_2504LT1_tlp",
+      "wall": "R2504NC1500SET", "floor": "R2504NC1502", "scenery": "R2504FD1504",
+      "placements": {"R2601NC1716": ["꽃"], "R2504NC1513": ["꽃"], "R2501NC1506": ["나무"]},
+      "preview_note": "햇살이 들어오는 밝은 방. 화분과 튤립 러그를 포인트로 놓고 나무 의자를 곁들인다."
+    },
+    "02": {
+      "theme_id": "THEME_2509NC1_tea",
+      "wall": "R2509NC1500SET", "floor": "R2509NC1502", "scenery": "R2509FD1500",
+      "placements": {"R2509NC1515": ["꽃"], "R2503NC1415": ["찻잔"], "R2509NC1512": []},
+      "preview_note": "햇살이 드는 찻방. 장미 장식과 찻잔을 배치하고 티포트를 곁들인다."
+    },
+    "03": {
+      "theme_id": "THEME_2510LT1_wit",
+      "wall": "R2510NC1600SET", "floor": "R2510NC1602", "scenery": "R2510FD1604",
+      "placements": {"R2504NC1808": ["책"], "R2506NC1832": ["책"], "R2510NC1019": []},
+      "preview_note": "어두운 호수 테마를 배경 참고로 사용한 서재. 책장과 펼쳐 놓을 책, 은은한 촛불을 둔다."
+    },
+    "04": {
+      "theme_id": "THEME_2506TS1_res",
+      "wall": "R2506NC1800SET", "floor": "R2506NC1802", "scenery": null,
+      "placements": {"R2503NC1415": ["찻잔"], "R2509NC1512": [], "R2511NC1107": []},
+      "preview_note": "차분한 찻방의 구도 참고. 테이블과 찻잔이 중심이며, 분위기는 가상 방 설정으로 유지한다."
+    },
+    "05": {
+      "theme_id": "FUKUBUKURO2508",
+      "wall": "R2508NC1000SET", "floor": "R2508NC1002", "scenery": "R2508FD1004",
+      "placements": {"R2508NC1014": ["꽃"], "R2506NC1511": ["꽃"], "R2501NC1506": ["나무"]},
+      "preview_note": "가상의 유리 온실에는 요정 정원 낮 풍경을 참고한다. 공식 도감에서 이 가상 방과 동일한 완성 이미지는 확인되지 않았다."
+    },
+    "06": {
+      "theme_id": "THEME_2506PP1_lib",
+      "wall": "R2506NC1200SET", "floor": "R2506NC1203", "scenery": null,
+      "placements": {"R2506NC1204": ["책"], "R2506NC1213": ["책"], "R2506NC1515": ["꽃"]},
+      "preview_note": "서점 벽과 바닥에 책과 수국을 함께 둔다. 꽃 제외 요청에서 빠지는 이유를 보여 주는 방이다."
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "note": "비교 실험용 확장 가상 방 12곳(07~18). 기존 6곳(01~06)은 handoff/room-dataset/room-catalog.json 그대로 쓰고, 이 파일의 placements는 같은 카탈로그의 items ID를 참조한다. 방 구성·태그·물주기 상태는 모두 이 데모가 정한 가상 설정이다.",
+ "rooms": [
+  {
+   "id": "07",
+   "name": "아침 햇살 서가",
+   "mood_tags": [
+    "밝음"
+   ],
+   "decor_tags": [
+    "책"
+   ],
+   "can_water": true,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2504NC1808",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2506NC1213",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2511NC1107",
+     "demo_decor_tags": []
+    }
+   ],
+   "scene": {
+    "preview_note": "햇살이 드는 밝은 서가. 책장과 책이 중심이고 꽃 장식은 없다."
+   }
+  },
+  {
+   "id": "08",
+   "name": "나무 향 공방",
+   "mood_tags": [
+    "밝음"
+   ],
+   "decor_tags": [
+    "나무"
+   ],
+   "can_water": true,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2501NC1506",
+     "demo_decor_tags": [
+      "나무"
+     ]
+    },
+    {
+     "item_id": "R2511NC1107",
+     "demo_decor_tags": []
+    }
+   ],
+   "scene": {
+    "preview_note": "밝은 공방. 나무 의자와 테이블만 둔 단정한 방."
+   }
+  },
+  {
+   "id": "09",
+   "name": "레몬빛 테라스",
+   "mood_tags": [
+    "밝음"
+   ],
+   "decor_tags": [
+    "나무",
+    "찻잔"
+   ],
+   "can_water": false,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2501NC1506",
+     "demo_decor_tags": [
+      "나무"
+     ]
+    },
+    {
+     "item_id": "R2503NC1415",
+     "demo_decor_tags": [
+      "찻잔"
+     ]
+    },
+    {
+     "item_id": "R2511NC1107",
+     "demo_decor_tags": []
+    }
+   ],
+   "scene": {
+    "preview_note": "밝고 나무 소품도 있지만 지금은 물을 줄 수 없는 방."
+   }
+  },
+  {
+   "id": "10",
+   "name": "장미 티룸",
+   "mood_tags": [
+    "밝음"
+   ],
+   "decor_tags": [
+    "꽃",
+    "찻잔"
+   ],
+   "can_water": false,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2509NC1515",
+     "demo_decor_tags": [
+      "꽃"
+     ]
+    },
+    {
+     "item_id": "R2503NC1415",
+     "demo_decor_tags": [
+      "찻잔"
+     ]
+    },
+    {
+     "item_id": "R2509NC1512",
+     "demo_decor_tags": []
+    }
+   ],
+   "scene": {
+    "preview_note": "밝은 장미 찻방. 지금은 물을 줄 수 없다."
+   }
+  },
+  {
+   "id": "11",
+   "name": "별빛 다락",
+   "mood_tags": [
+    "어두움"
+   ],
+   "decor_tags": [
+    "책"
+   ],
+   "can_water": false,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2504NC1808",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2506NC1832",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2510NC1019",
+     "demo_decor_tags": []
+    }
+   ],
+   "scene": {
+    "preview_note": "어두운 다락 서재. 지금은 물을 줄 수 없다."
+   }
+  },
+  {
+   "id": "12",
+   "name": "촛불 찻방",
+   "mood_tags": [
+    "어두움"
+   ],
+   "decor_tags": [
+    "찻잔"
+   ],
+   "can_water": true,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2503NC1415",
+     "demo_decor_tags": [
+      "찻잔"
+     ]
+    },
+    {
+     "item_id": "R2509NC1512",
+     "demo_decor_tags": []
+    },
+    {
+     "item_id": "R2510NC1019",
+     "demo_decor_tags": []
+    }
+   ],
+   "scene": {
+    "preview_note": "촛불을 켠 어두운 찻방."
+   }
+  },
+  {
+   "id": "13",
+   "name": "밤의 꽃정원",
+   "mood_tags": [
+    "어두움"
+   ],
+   "decor_tags": [
+    "꽃"
+   ],
+   "can_water": true,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2508NC1014",
+     "demo_decor_tags": [
+      "꽃"
+     ]
+    },
+    {
+     "item_id": "R2506NC1511",
+     "demo_decor_tags": [
+      "꽃"
+     ]
+    },
+    {
+     "item_id": "R2510NC1019",
+     "demo_decor_tags": []
+    }
+   ],
+   "scene": {
+    "preview_note": "밤에 꽃이 가득한 방."
+   }
+  },
+  {
+   "id": "14",
+   "name": "수국 독서실",
+   "mood_tags": [
+    "조용함"
+   ],
+   "decor_tags": [
+    "책",
+    "꽃"
+   ],
+   "can_water": true,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2506NC1204",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2506NC1832",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2506NC1515",
+     "demo_decor_tags": [
+      "꽃"
+     ]
+    }
+   ],
+   "scene": {
+    "preview_note": "조용하고 물도 줄 수 있지만 수국 장식이 있는 방."
+   }
+  },
+  {
+   "id": "15",
+   "name": "조용한 나무 서재",
+   "mood_tags": [
+    "조용함"
+   ],
+   "decor_tags": [
+    "책",
+    "나무"
+   ],
+   "can_water": false,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2506NC1204",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2506NC1213",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2501NC1506",
+     "demo_decor_tags": [
+      "나무"
+     ]
+    }
+   ],
+   "scene": {
+    "preview_note": "조용하고 꽃 장식도 없지만 지금은 물을 줄 수 없는 방."
+   }
+  },
+  {
+   "id": "16",
+   "name": "숲속 책 오두막",
+   "mood_tags": [
+    "조용함"
+   ],
+   "decor_tags": [
+    "나무",
+    "책"
+   ],
+   "can_water": true,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2501NC1506",
+     "demo_decor_tags": [
+      "나무"
+     ]
+    },
+    {
+     "item_id": "R2504NC1808",
+     "demo_decor_tags": [
+      "책"
+     ]
+    },
+    {
+     "item_id": "R2506NC1832",
+     "demo_decor_tags": [
+      "책"
+     ]
+    }
+   ],
+   "scene": {
+    "preview_note": "조용한 오두막. 나무 의자와 책이 있고 꽃 장식은 없다."
+   }
+  },
+  {
+   "id": "17",
+   "name": "한낮의 찻집",
+   "mood_tags": [
+    "밝음"
+   ],
+   "decor_tags": [
+    "찻잔",
+    "나무"
+   ],
+   "can_water": true,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2503NC1415",
+     "demo_decor_tags": [
+      "찻잔"
+     ]
+    },
+    {
+     "item_id": "R2509NC1512",
+     "demo_decor_tags": []
+    },
+    {
+     "item_id": "R2501NC1506",
+     "demo_decor_tags": [
+      "나무"
+     ]
+    }
+   ],
+   "scene": {
+    "preview_note": "밝은 찻집. 찻잔과 나무 의자가 있다."
+   }
+  },
+  {
+   "id": "18",
+   "name": "고요한 꽃 찻방",
+   "mood_tags": [
+    "조용함"
+   ],
+   "decor_tags": [
+    "꽃",
+    "찻잔"
+   ],
+   "can_water": false,
+   "room_type": "synthetic",
+   "placements": [
+    {
+     "item_id": "R2601NC1716",
+     "demo_decor_tags": [
+      "꽃"
+     ]
+    },
+    {
+     "item_id": "R2503NC1415",
+     "demo_decor_tags": [
+      "찻잔"
+     ]
+    },
+    {
+     "item_id": "R2511NC1107",
+     "demo_decor_tags": []
+    }
+   ],
+   "scene": {
+    "preview_note": "조용하지만 꽃 장식이 있고 지금은 물을 줄 수 없는 방."
+   }
+  }
+ ]
+}

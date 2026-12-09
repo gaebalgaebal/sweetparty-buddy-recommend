@@ -1,0 +1,798 @@
+{
+  "schema_version": 1,
+  "source": {
+    "catalog_url": "https://www.sweetdays.jp/library/index.html?language=kr",
+    "server": "KR",
+    "checked_date_kst": "2026-12-09",
+    "response_item_count": 9965,
+    "response_theme_count": 181,
+    "image_usage": "reference_links_only"
+  },
+  "rooms": [
+    {
+      "id": "01",
+      "name": "햇살 꽃방",
+      "mood_tags": [
+        "밝음"
+      ],
+      "decor_tags": [
+        "꽃",
+        "나무"
+      ],
+      "can_water": true,
+      "room_type": "synthetic",
+      "scene": {
+        "reference_theme_id": "THEME_2504LT1_tlp",
+        "wall_item_id": "R2504NC1500SET",
+        "floor_item_id": "R2504NC1502",
+        "scenery_item_id": "R2504FD1504",
+        "layout_reference_url": null,
+        "preview_note": "햇살이 들어오는 밝은 방. 화분과 튤립 러그를 포인트로 놓고 나무 의자를 곁들인다."
+      },
+      "placements": [
+        {
+          "item_id": "R2601NC1716",
+          "demo_decor_tags": [
+            "꽃"
+          ]
+        },
+        {
+          "item_id": "R2504NC1513",
+          "demo_decor_tags": [
+            "꽃"
+          ]
+        },
+        {
+          "item_id": "R2501NC1506",
+          "demo_decor_tags": [
+            "나무"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "봄빛 찻방",
+      "mood_tags": [
+        "밝음"
+      ],
+      "decor_tags": [
+        "꽃",
+        "찻잔"
+      ],
+      "can_water": true,
+      "room_type": "synthetic",
+      "scene": {
+        "reference_theme_id": "THEME_2509NC1_tea",
+        "wall_item_id": "R2509NC1500SET",
+        "floor_item_id": "R2509NC1502",
+        "scenery_item_id": "R2509FD1500",
+        "layout_reference_url": null,
+        "preview_note": "햇살이 드는 찻방. 장미 장식과 찻잔을 배치하고 티포트를 곁들인다."
+      },
+      "placements": [
+        {
+          "item_id": "R2509NC1515",
+          "demo_decor_tags": [
+            "꽃"
+          ]
+        },
+        {
+          "item_id": "R2503NC1415",
+          "demo_decor_tags": [
+            "찻잔"
+          ]
+        },
+        {
+          "item_id": "R2509NC1512",
+          "demo_decor_tags": []
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "달빛 책방",
+      "mood_tags": [
+        "어두움",
+        "조용함"
+      ],
+      "decor_tags": [
+        "책"
+      ],
+      "can_water": true,
+      "room_type": "synthetic",
+      "scene": {
+        "reference_theme_id": "THEME_2510LT1_wit",
+        "wall_item_id": "R2510NC1600SET",
+        "floor_item_id": "R2510NC1602",
+        "scenery_item_id": "R2510FD1604",
+        "layout_reference_url": null,
+        "preview_note": "어두운 호수 테마를 배경 참고로 사용한 서재. 책장과 펼쳐 놓을 책, 은은한 촛불을 둔다."
+      },
+      "placements": [
+        {
+          "item_id": "R2504NC1808",
+          "demo_decor_tags": [
+            "책"
+          ]
+        },
+        {
+          "item_id": "R2506NC1832",
+          "demo_decor_tags": [
+            "책"
+          ]
+        },
+        {
+          "item_id": "R2510NC1019",
+          "demo_decor_tags": []
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "고요한 찻방",
+      "mood_tags": [
+        "조용함"
+      ],
+      "decor_tags": [
+        "찻잔"
+      ],
+      "can_water": true,
+      "room_type": "synthetic",
+      "scene": {
+        "reference_theme_id": "THEME_2506TS1_res",
+        "wall_item_id": "R2506NC1800SET",
+        "floor_item_id": "R2506NC1802",
+        "scenery_item_id": null,
+        "layout_reference_url": null,
+        "preview_note": "차분한 찻방의 구도 참고. 테이블과 찻잔이 중심이며, 분위기는 가상 방 설정으로 유지한다."
+      },
+      "placements": [
+        {
+          "item_id": "R2503NC1415",
+          "demo_decor_tags": [
+            "찻잔"
+          ]
+        },
+        {
+          "item_id": "R2509NC1512",
+          "demo_decor_tags": []
+        },
+        {
+          "item_id": "R2511NC1107",
+          "demo_decor_tags": []
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "유리 온실",
+      "mood_tags": [
+        "밝음"
+      ],
+      "decor_tags": [
+        "꽃",
+        "나무"
+      ],
+      "can_water": false,
+      "room_type": "synthetic",
+      "scene": {
+        "reference_theme_id": "FUKUBUKURO2508",
+        "wall_item_id": "R2508NC1000SET",
+        "floor_item_id": "R2508NC1002",
+        "scenery_item_id": "R2508FD1004",
+        "layout_reference_url": null,
+        "preview_note": "가상의 유리 온실에는 요정 정원 낮 풍경을 참고한다. 공식 도감에서 이 가상 방과 동일한 완성 이미지는 확인되지 않았다."
+      },
+      "placements": [
+        {
+          "item_id": "R2508NC1014",
+          "demo_decor_tags": [
+            "꽃"
+          ]
+        },
+        {
+          "item_id": "R2506NC1511",
+          "demo_decor_tags": [
+            "꽃"
+          ]
+        },
+        {
+          "item_id": "R2501NC1506",
+          "demo_decor_tags": [
+            "나무"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "꽃이 핀 서재",
+      "mood_tags": [
+        "조용함"
+      ],
+      "decor_tags": [
+        "책",
+        "꽃"
+      ],
+      "can_water": true,
+      "room_type": "synthetic",
+      "scene": {
+        "reference_theme_id": "THEME_2506PP1_lib",
+        "wall_item_id": "R2506NC1200SET",
+        "floor_item_id": "R2506NC1203",
+        "scenery_item_id": null,
+        "layout_reference_url": null,
+        "preview_note": "서점 벽과 바닥에 책과 수국을 함께 둔다. 꽃 제외 요청에서 빠지는 이유를 보여 주는 방이다."
+      },
+      "placements": [
+        {
+          "item_id": "R2506NC1204",
+          "demo_decor_tags": [
+            "책"
+          ]
+        },
+        {
+          "item_id": "R2506NC1213",
+          "demo_decor_tags": [
+            "책"
+          ]
+        },
+        {
+          "item_id": "R2506NC1515",
+          "demo_decor_tags": [
+            "꽃"
+          ]
+        }
+      ]
+    }
+  ],
+  "items": {
+    "R2501NC1506": {
+      "name_ko": "친구들이 보내준 편지가 도착하는 체리 나무 의자",
+      "theme_id": "THEME_2501MM1_hbd",
+      "category_source": "イス",
+      "category_ko": "의자",
+      "rarity": "R",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/2b/660cd717.png"
+    },
+    "R2503NC1415": {
+      "name_ko": "잠시 한숨 돌리는 한교동 찻잔",
+      "theme_id": "THEME_2503HG1_bas",
+      "category_source": "雑貨",
+      "category_ko": "잡화",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/4a/32e7dc9a.png"
+    },
+    "R2504FD1504": {
+      "name_ko": "튤립이 가득 핀 아름다운 풍경",
+      "theme_id": "THEME_2504LT1_tlp",
+      "category_source": "背景",
+      "category_ko": "풍경",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/bb/31e0763a.png"
+    },
+    "R2504NC1500SET": {
+      "name_ko": "봄을 기다리는 왕자의 약속이 깃든 벽지",
+      "theme_id": "THEME_2504LT1_tlp",
+      "category_source": "壁",
+      "category_ko": "벽지",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/e6/102c4d9e.png"
+    },
+    "R2504NC1502": {
+      "name_ko": "봄을 기다리는 왕자의 약속이 깃든 바닥",
+      "theme_id": "THEME_2504LT1_tlp",
+      "category_source": "床",
+      "category_ko": "바닥",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/e6/6c316e21.png"
+    },
+    "R2504NC1513": {
+      "name_ko": "봄을 알리는 방의 튤립 러그",
+      "theme_id": "THEME_2504LT1_tlp",
+      "category_source": "ラグ＆パーテーション",
+      "category_ko": "러그·파티션",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/72/930e270f.png"
+    },
+    "R2504NC1808": {
+      "name_ko": "교과서를 넣는 큰 책장 체스트",
+      "theme_id": "THEME_2504NC1_dor",
+      "category_source": "チェスト",
+      "category_ko": "체스트",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/d5/cee5a886.png"
+    },
+    "R2506NC1200SET": {
+      "name_ko": "6월의 루드베키아 서점 벽지",
+      "theme_id": "THEME_2506PP1_lib",
+      "category_source": "壁",
+      "category_ko": "벽지",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/b2/8e572cf2.png"
+    },
+    "R2506NC1203": {
+      "name_ko": "6월의 루드베키아 서점 바닥",
+      "theme_id": "THEME_2506PP1_lib",
+      "category_source": "床",
+      "category_ko": "바닥",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/77/1edaf186.png"
+    },
+    "R2506NC1204": {
+      "name_ko": "문득 눈길을 사로잡는 책장 도어",
+      "theme_id": "THEME_2506PP1_lib",
+      "category_source": "ドア",
+      "category_ko": "문",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/b7/69043f68.png"
+    },
+    "R2506NC1213": {
+      "name_ko": "루드베키아 책갈피를 꽂은 책",
+      "theme_id": "THEME_2506PP1_lib",
+      "category_source": "雑貨",
+      "category_ko": "잡화",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/a7/c785c9d4.png"
+    },
+    "R2506NC1511": {
+      "name_ko": "빛방울이 맺힌 수국 플라워 스탠드",
+      "theme_id": "THEME_2506WM1_suk",
+      "category_source": "ラグ＆パーテーション",
+      "category_ko": "러그·파티션",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/f3/8087f3cf.png"
+    },
+    "R2506NC1515": {
+      "name_ko": "눈물을 머금은 수국",
+      "theme_id": "THEME_2506WM1_suk",
+      "category_source": "雑貨",
+      "category_ko": "잡화",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/17/0d0c748b.png"
+    },
+    "R2506NC1800SET": {
+      "name_ko": "따스한 햇살이 가득한 주말의 벽지",
+      "theme_id": "THEME_2506TS1_res",
+      "category_source": "壁",
+      "category_ko": "벽지",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/54/780783ac.png"
+    },
+    "R2506NC1802": {
+      "name_ko": "따스한 햇살이 가득한 주말의 바닥",
+      "theme_id": "THEME_2506TS1_res",
+      "category_source": "床",
+      "category_ko": "바닥",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/43/cb35c72f.png"
+    },
+    "R2506NC1832": {
+      "name_ko": "주말은 독서♪ 읽다 만 책",
+      "theme_id": "THEME_2506TS1_res",
+      "category_source": "雑貨",
+      "category_ko": "잡화",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/85/fb29471a.png"
+    },
+    "R2508FD1004": {
+      "name_ko": "꽃이 만개한 요정 정원의 낮 풍경",
+      "theme_id": "FUKUBUKURO2508",
+      "category_source": "背景",
+      "category_ko": "풍경",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/ab/b29cfa66.png"
+    },
+    "R2508NC1000SET": {
+      "name_ko": "꽃이 가득한 요정 정원의 벽지",
+      "theme_id": "FUKUBUKURO2508",
+      "category_source": "壁",
+      "category_ko": "벽지",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/2c/745f4f97.png"
+    },
+    "R2508NC1002": {
+      "name_ko": "꽃이 가득한 요정 정원의 바닥",
+      "theme_id": "FUKUBUKURO2508",
+      "category_source": "床",
+      "category_ko": "바닥",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/dd/894ea5e6.png"
+    },
+    "R2508NC1014": {
+      "name_ko": "요정이 사랑하는 튤립",
+      "theme_id": "FUKUBUKURO2508",
+      "category_source": "雑貨",
+      "category_ko": "잡화",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/a2/77805b4b.png"
+    },
+    "R2509FD1500": {
+      "name_ko": "따스한 로즈 살롱 풍경",
+      "theme_id": "THEME_2509NC1_tea",
+      "category_source": "背景",
+      "category_ko": "풍경",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/27/f1efbd7f.png"
+    },
+    "R2509NC1500SET": {
+      "name_ko": "부드러운 햇살 속 로즈 티타임 벽지",
+      "theme_id": "THEME_2509NC1_tea",
+      "category_source": "壁",
+      "category_ko": "벽지",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/01/51842d2a.png"
+    },
+    "R2509NC1502": {
+      "name_ko": "부드러운 햇살 속 로즈 티타임 바닥",
+      "theme_id": "THEME_2509NC1_tea",
+      "category_source": "床",
+      "category_ko": "바닥",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/d8/d08c096b.png"
+    },
+    "R2509NC1512": {
+      "name_ko": "내가 좋아하는 티포트",
+      "theme_id": "THEME_2509NC1_tea",
+      "category_source": "雑貨",
+      "category_ko": "잡화",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/19/2f624689.png"
+    },
+    "R2509NC1515": {
+      "name_ko": "따스한 로즈 살롱 꽃",
+      "theme_id": "THEME_2509NC1_tea",
+      "category_source": "お花",
+      "category_ko": "꽃",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/da/c4c7498a.png"
+    },
+    "R2510FD1604": {
+      "name_ko": "운명을 비추는 호수와 마녀들의 점술식 풍경",
+      "theme_id": "THEME_2510LT1_wit",
+      "category_source": "背景",
+      "category_ko": "풍경",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/6e/96d09189.png"
+    },
+    "R2510NC1019": {
+      "name_ko": "무드를 담은 촛불",
+      "theme_id": "FUKUBUKURO2510",
+      "category_source": "雑貨",
+      "category_ko": "잡화",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/4b/0adfd480.png"
+    },
+    "R2510NC1600SET": {
+      "name_ko": "고요하게 운명을 비추는 호수 벽지",
+      "theme_id": "THEME_2510LT1_wit",
+      "category_source": "壁",
+      "category_ko": "벽지",
+      "rarity": "SR",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/a8/9e16c227.png"
+    },
+    "R2510NC1602": {
+      "name_ko": "고요하게 운명을 비추는 호수 바닥",
+      "theme_id": "THEME_2510LT1_wit",
+      "category_source": "床",
+      "category_ko": "바닥",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/b3/b32f9c1a.png"
+    },
+    "R2511NC1107": {
+      "name_ko": "단란한 티타임 테이블",
+      "theme_id": "THEME_2511KT1_hbd",
+      "category_source": "テーブル",
+      "category_ko": "테이블",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/9d/3fd44595.png"
+    },
+    "R2601NC1716": {
+      "name_ko": "아름다운 레드 플라워 화분",
+      "theme_id": "THEME_2601MM1_bd8",
+      "category_source": "雑貨",
+      "category_ko": "잡화",
+      "rarity": "N",
+      "thumbnail_url": "https://www.sweetdays.jp/library/image/item/a7/b41e04d6.png"
+    }
+  },
+  "themes": {
+    "FUKUBUKURO2508": {
+      "name_ko": "꽃이 활짝 핀 궁전의 요정 여왕",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=FUKUBUKURO2508",
+      "banner_url": null
+    },
+    "FUKUBUKURO2510": {
+      "name_ko": "고양이와 함께하는★장난꾸러기 할로윈 밤",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=FUKUBUKURO2510",
+      "banner_url": null
+    },
+    "THEME_2501MM1_hbd": {
+      "name_ko": "마이멜로디의 생일 2025",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2501MM1_hbd",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/966a7b435d.png"
+    },
+    "THEME_2503HG1_bas": {
+      "name_ko": "BASIC STYLE♡HANGYODON",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2503HG1_bas",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/a5a321bcab.png"
+    },
+    "THEME_2504LT1_tlp": {
+      "name_ko": "봄을 기다리는 왕자의 약속",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2504LT1_tlp",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/d7a9764fe8.png"
+    },
+    "THEME_2504NC1_dor": {
+      "name_ko": "기숙학교에 찾아온 유령",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2504NC1_dor",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/769406bbd1.png"
+    },
+    "THEME_2506PP1_lib": {
+      "name_ko": "6월의 루드베키아 서점",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2506PP1_lib",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/4bcd5649cb.png"
+    },
+    "THEME_2506TS1_res": {
+      "name_ko": "따스한 햇살이 가득한 주말",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2506TS1_res",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/686a773390.png"
+    },
+    "THEME_2506WM1_suk": {
+      "name_ko": "비 내리는 수국 정원에서 한 맹세",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2506WM1_suk",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/697645c0ae.png"
+    },
+    "THEME_2509NC1_tea": {
+      "name_ko": "부드러운 햇살 속 로즈 티타임",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2509NC1_tea",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/3f65abd1fa.png"
+    },
+    "THEME_2510LT1_wit": {
+      "name_ko": "고요하게 운명을 비추는 호수",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2510LT1_wit",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/e0afd34c79.png"
+    },
+    "THEME_2511KT1_hbd": {
+      "name_ko": "헬로키티의 생일 2025",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2511KT1_hbd",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/c5781ec09b.png"
+    },
+    "THEME_2601MM1_bd8": {
+      "name_ko": "마이멜로디의 생일 2026",
+      "catalog_url": "https://www.sweetdays.jp/library/detail.html?language=kr&theme_id=THEME_2601MM1_bd8",
+      "banner_url": "https://www.sweetdays.jp/library/image/theme/ko/52d008967e.png"
+    }
+  },
+  "cases": [
+    {
+      "id": "A",
+      "input": "밝고 꽃이 많은 방에 가고 싶어. 나무 소품도 있으면 좋겠고, 지금 물 줄 수 있는 곳만 보여줘.",
+      "expected_intent": {
+        "preferred_mood_tags": [
+          "밝음"
+        ],
+        "preferred_decor_tags": [
+          "꽃",
+          "나무"
+        ],
+        "exclude_tags": [],
+        "require_can_water": true
+      },
+      "expected_top": [
+        {
+          "id": "01",
+          "score": 4
+        },
+        {
+          "id": "02",
+          "score": 3
+        }
+      ],
+      "expected_exclusion_example": {
+        "id": "05",
+        "reason": "물주기 불가"
+      }
+    },
+    {
+      "id": "B",
+      "input": "조용한 책방 느낌이면 좋겠어. 꽃 장식은 빼고, 지금 물 줄 수 있는 곳만 보여줘.",
+      "expected_intent": {
+        "preferred_mood_tags": [
+          "조용함"
+        ],
+        "preferred_decor_tags": [
+          "책"
+        ],
+        "exclude_tags": [
+          "꽃"
+        ],
+        "require_can_water": true
+      },
+      "expected_top": [
+        {
+          "id": "03",
+          "score": 3
+        },
+        {
+          "id": "04",
+          "score": 2
+        }
+      ],
+      "expected_exclusion_example": {
+        "id": "06",
+        "reason": "제외 조건: 꽃"
+      }
+    }
+  ],
+  "image_checks": {
+    "https://www.sweetdays.jp/library/image/item/01/51842d2a.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/17/0d0c748b.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/19/2f624689.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/27/f1efbd7f.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/2b/660cd717.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/2c/745f4f97.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/43/cb35c72f.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/4a/32e7dc9a.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/4b/0adfd480.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/54/780783ac.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/6e/96d09189.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/72/930e270f.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/77/1edaf186.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/85/fb29471a.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/9d/3fd44595.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/a2/77805b4b.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/a7/b41e04d6.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/a7/c785c9d4.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/a8/9e16c227.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/ab/b29cfa66.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/b2/8e572cf2.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/b3/b32f9c1a.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/b7/69043f68.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/bb/31e0763a.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/d5/cee5a886.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/d8/d08c096b.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/da/c4c7498a.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/dd/894ea5e6.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/e6/102c4d9e.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/e6/6c316e21.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/item/f3/8087f3cf.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/3f65abd1fa.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/4bcd5649cb.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/52d008967e.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/686a773390.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/697645c0ae.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/769406bbd1.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/966a7b435d.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/a5a321bcab.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/c5781ec09b.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/d7a9764fe8.png": {
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://www.sweetdays.jp/library/image/theme/ko/e0afd34c79.png": {
+      "status": 200,
+      "content_type": "image/png"
+    }
+  }
+}
