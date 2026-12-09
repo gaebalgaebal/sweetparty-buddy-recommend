@@ -72,4 +72,4 @@ py -3.12 -m venv .venv
 
 - `app.py` 화면 · `intent.py` AI 해석(프롬프트·스키마·샘플) · `recommender.py` 규칙·소품 근거 · `catalog.py` 방·소품 데이터 연결(6곳/18곳, 누락 ID는 ‘확인 필요’) · `scenes.py` 자체 제작 방 그림 · `stage.py` + `stage/index.html` 이동·물주기 무대 · `experiment.py` 과제·판정·기록
 - `data/rooms-extended.json` 확장 방 12곳 · `data/experiment_log.csv` 기록
-- `tests/` · `tools/verify_model.py` · `tools/capture.py`
+- `tests/` · `tools/verify_model.py` · `tools/capture.py` · `tools/check_flow.py [URL] [pc|mobile]`(로컬·배포 URL에서 추천 → 방문 → 이동 → 물주기 점검, 시각 기록)

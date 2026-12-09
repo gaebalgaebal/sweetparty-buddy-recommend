@@ -40,7 +40,7 @@ def press(loc):
 
 
 with sync_playwright() as p:
-    browser = p.chromium.launch(channel="msedge")
+    browser = p.chromium.launch(channel="msedge", args=["--no-proxy-server"])   # 프록시 자동 탐색 대기(약 20초)가 시간에 섞이지 않게
     opts = (dict(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
             if MOBILE else dict(viewport={"width": 1100, "height": 900}))
     pg = browser.new_context(locale="ko-KR", **opts).new_page()   # 새 컨텍스트 = 쿠키·세션 없는 새 브라우저 세션
